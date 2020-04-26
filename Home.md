@@ -1,3 +1,3 @@
 Welcome to the Job-Ads wiki!
 
-[mailto://margarita@sofiatechrecruitment.com Apply Now!]
+[Apply Now!](mailto://margarita@sofiatechrecruitment.com)
